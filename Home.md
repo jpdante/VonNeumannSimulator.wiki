@@ -17,25 +17,23 @@ Welcome to the VonNeumannSimulator wiki!
 Use #<number> to define fixed numbers in the code itself.
 
 ### Example
-`
-MUL #0
-ADD #5
-STO A
-STO B
-NOP
-LOD A
-MUL #5
-STO A
-LOD B
-SUB #1
-STO B
-JMZ 14
-JMP 6
-LOD A
-DIV #100
-STO A
-HLT
-`
+1. MUL #0
+2. ADD #5
+3. STO A
+4. STO B
+5. NOP
+6. LOD A
+7. MUL #5
+8. STO A
+9. LOD B
+10. SUB #1
+11. STO B
+12. JMZ 14
+13. JMP 6
+14. LOD A
+15. DIV #100
+16. STO A
+17. HLT
 
 ## Português
 Bem-vindo ao wiki do VonNeumannSimulator!
@@ -56,22 +54,20 @@ Bem-vindo ao wiki do VonNeumannSimulator!
 Utilize #<numero> para definir números fixos no próprio código
 
 ### Exemplo
-`
-MUL #0
-ADD #5
-STO A
-STO B
-NOP
-LOD A
-MUL #5
-STO A
-LOD B
-SUB #1
-STO B
-JMZ 14
-JMP 6
-LOD A
-DIV #100
-STO A
-HLT
-`
+1. MUL #0
+2. ADD #5
+3. STO A
+4. STO B
+5. NOP
+6. LOD A
+7. MUL #5
+8. STO A
+9. LOD B
+10. SUB #1
+11. STO B
+12. JMZ 14
+13. JMP 6
+14. LOD A
+15. DIV #100
+16. STO A
+17. HLT
