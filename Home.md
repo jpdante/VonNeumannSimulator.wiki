@@ -17,7 +17,7 @@ Welcome to the VonNeumannSimulator wiki!
 Use #<number> to define fixed numbers in the code itself.
 
 ### Example
-1. MUL #0
+1. `MUL #0`
 2. ADD #5
 3. STO A
 4. STO B
