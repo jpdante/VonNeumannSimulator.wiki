@@ -33,7 +33,7 @@ Use #<number> to define fixed numbers in the code itself.
 14. LOD A
 15. DIV #100
 16. STO A
-17. HLT1
+17. HLT
 
 ## Português
 Bem-vindo ao wiki do VonNeumannSimulator!
